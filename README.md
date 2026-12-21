@@ -17,4 +17,4 @@ works with Maya's own attributes, Arnold, and V-ray
 
 some nodes still need to be worked on 
 please feel free to tell your suggestions in this server's MB Live Link Suggestions channel ! (or even outside discord honestly)
-https://discord.gg/wSrhz8xZD
+https://discord.gg/BtjPZFNNXs
