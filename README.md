@@ -1,2 +1,20 @@
 # Mb-Live-Link
-Live Link for Maya and Blender for people who want to render in Maya using blender's cycles or eevee
+
+a script/addon that you have to install on Maya and Blender
+
+Installation:
+simply install it from maya's plugin browse option
+and install it in blenders preferences addons
+
+usage:
+there are also buttons to make the curves, joints and light visible and invisible on the panel and in the settings window
+it renders viewport real time, single frame, animation, with/without motion blur
+has bounce light (needs to have the attribute added to the selected lights from the MB Settings > Attributes) light angle/radius settings
+and toon (can be edited and turned on and off in each material in the extra material settings)
+
+compatibility:
+works with Maya's own attributes, Arnold, and V-ray
+
+some nodes still need to be worked on 
+please feel free to tell your suggestions in this server's MB Live Link Suggestions channel ! (or even outside discord honestly)
+https://discord.gg/wSrhz8xZD
