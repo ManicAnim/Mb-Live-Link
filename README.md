@@ -19,3 +19,4 @@ works with Maya's own attributes, Arnold, and V-ray
 some nodes still need to be worked on 
 please feel free to tell your suggestions in this server's MB Live Link Suggestions channel ! (or even outside discord honestly)
 https://discord.gg/BtjPZFNNXs
+<img width="1919" height="942" alt="2026-12-22 00_29_09" src="https://github.com/user-attachments/assets/1c6b5a61-0b34-459c-8b31-4b810d97994c" />
