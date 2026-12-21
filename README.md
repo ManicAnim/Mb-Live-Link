@@ -1,6 +1,7 @@
 # Mb-Live-Link
 
 a script/addon that you have to install on Maya and Blender
+WARNING: this tool is Vibe coded, there are risks of overusing the resources but ive tried my best to fix them
 
 Installation:
 simply install it from maya's plugin browse option
