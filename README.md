@@ -24,10 +24,10 @@ please feel free to tell your suggestions in this server's MB Live Link Suggesti
 https://discord.gg/BtjPZFNNXs
 <img width="1919" height="942" alt="2026-12-22 00_29_09" src="https://github.com/user-attachments/assets/1c6b5a61-0b34-459c-8b31-4b810d97994c" />
 
-
+An animation render using the script (Motionblur on):
 https://github.com/user-attachments/assets/03000ff6-22aa-44fd-968d-c879cbd5b71d
 
 
-
+An animation render viewport preview (DLSS denoiser, Performance mode, Maya threads 2, Blender threads 6, depth of field ON):
 https://github.com/user-attachments/assets/362e2bd0-cab9-4b42-b863-499296aae5e1
 
