@@ -1,11 +1,14 @@
 # Mb-Live-Link
 
 a script/addon that you have to install on Maya and Blender
-WARNING: this tool is Vibe coded, there are risks of overusing the resources but ive tried my best to fix them
+
+WARNING: this tool is Vibe coded
 
 Installation:
 simply place the code into Maya's plugin location Documents\maya\2027\plug-ins   and turn it on from Maya's plugin manager
 and install it in blenders preferences addons
+
+recommendations: Maya uses a lot of unnecessary cpu for no reason you can turn on the Limit CPU threads  and put the maya threads to 5 or any number you think doesnt cause you any issue, you can lower the blender threads too but overall the blender thread usage isnt really as bad as maya's (its not cause of the script, maya just uses more cpu for no reason.)
 
 usage:
 there are also buttons to make the curves, joints and light visible and invisible on the panel and in the settings window
