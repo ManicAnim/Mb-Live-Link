@@ -1,4 +1,4 @@
-# Mb-Live-Link
+# MB-Live-Link
 
 a script/addon that you have to install on Maya and Blender
 
